@@ -2,224 +2,413 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="only light">
-<meta name="theme-color" content="#f5f1e8">
-<title>10월 월말 회고 | 일독클</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#f6f5f1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>2026, 한 해를 담다 | 일독클 연말 회고</title>
 <style>
-:root{color-scheme:only light;--bg:#f5f1e8;--card:#fffdf8;--ink:#282621;--muted:#777168;--line:#ded6c9;--accent:#9a7412}
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#f5f1e8!important;color:#282621!important;color-scheme:only light!important}
-body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-text-size-adjust:100%}
-.wrap{max-width:700px;margin:auto;padding:20px 15px 80px;background:#f5f1e8!important}
-.hero{padding:24px 6px 12px}.eyebrow{font-size:12px;letter-spacing:.18em;color:#777168;font-weight:800}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:37px;line-height:1.05;margin:9px 0 10px;color:#282621}
-.sub{color:#777168;font-size:14px;line-height:1.7}
-.card,.result-card{background:#fffdf8!important;color:#282621!important;border:1px solid #ded6c9;border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,.035)}
-.section-title{font-size:18px;font-weight:800;margin:22px 4px 10px}.pick{display:flex;gap:12px;align-items:flex-start}.pick input{width:22px;height:22px;margin-top:1px;accent-color:#9a7412}
-.pick label{font-weight:800;font-size:17px}.hint{font-size:13px;color:#777168;margin-top:5px;line-height:1.5}.fields{display:none;margin-top:14px;padding-top:14px;border-top:1px dashed #ded6c9}.fields.on{display:block}
-input,textarea,button{color-scheme:only light!important}input[type=text],textarea{width:100%;border:1px solid #ded6c9!important;border-radius:12px;background:#fff!important;color:#282621!important;-webkit-text-fill-color:#282621!important;padding:12px;font:inherit;margin-top:8px}
-input::placeholder,textarea::placeholder{color:#918a80!important;-webkit-text-fill-color:#918a80!important;opacity:1}textarea{min-height:92px;resize:vertical}.photo{margin-top:10px}.photo input{width:100%;color:#282621!important}
-.preview{width:100%;max-height:320px;object-fit:contain;border-radius:13px;margin-top:10px;display:none;background:#f7f3ea!important}
-.required{border-left:4px solid #9a7412}.req{font-size:11px;font-weight:700;background:#f0eadc!important;color:#5f4c18!important;border-radius:999px;padding:4px 8px;margin-left:6px}
-.actions{position:sticky;bottom:0;padding:14px 0 4px;background:linear-gradient(transparent,#f5f1e8 35%)}button{border:0;border-radius:14px;padding:14px 16px;font-weight:800;font-size:15px;cursor:pointer}
-.primary{width:100%;background:#282621!important;color:#fff!important;-webkit-text-fill-color:#fff!important}.secondary{background:#e7e0d3!important;color:#282621!important}.danger{background:#eee3e1!important;color:#6a2d27!important;width:100%;margin-top:10px}
-.status,.privacy,.footer{text-align:center;font-size:12px;color:#777168;line-height:1.55;margin-top:14px}.browser-note{margin:10px 2px 0;padding:10px 12px;border:1px solid #ded6c9;border-radius:12px;background:#fffdf8!important;color:#777168!important;font-size:11px;line-height:1.55;text-align:center}
-#result{display:none;background:#f5f1e8!important}.result-head{text-align:center;padding:28px 8px 18px}.result-head h2{font-family:Georgia,serif;font-size:40px;margin:5px 0}.name-display{font-size:15px;font-weight:700;margin-top:8px}
-.result-card{padding:0;overflow:hidden;border-radius:20px}.result-card img{width:100%;max-height:440px;object-fit:contain;display:block;background:#f7f3ea!important}.result-body{padding:18px}.result-label{font-size:11px;letter-spacing:.14em;color:#777168;font-weight:800}
-.result-question,.print-question{margin:7px 0 10px;font-size:13px;line-height:1.6;color:#777168;font-weight:600}.result-title{font-size:21px;font-weight:800;margin:7px 0}.result-text{white-space:pre-wrap;line-height:1.7;color:#45413a}
-.result-required{padding:22px;border-top:1px solid #ded6c9}.result-required:first-of-type{border-top:0}.result-required h3{margin:5px 0 10px;font-size:19px}.result-actions{display:flex;gap:10px;margin-top:18px}.result-actions button{flex:1}
-@media(prefers-color-scheme:dark){
- html,body,.wrap,#result{background:#f5f1e8!important;color:#282621!important}.card,.result-card,.browser-note{background:#fffdf8!important;color:#282621!important}
- input[type=text],textarea{background:#fff!important;color:#282621!important;-webkit-text-fill-color:#282621!important}.sub,.hint,.status,.privacy,.footer,.result-question,.print-question{color:#777168!important}
-}
-@media(max-width:420px){h1{font-size:32px}.wrap{padding-left:13px;padding-right:13px}}
-@media print{
- @page{size:A4 portrait;margin:0}
- html,body,.wrap,#result{width:210mm!important;background:#fff!important;margin:0!important;padding:0!important;color:#222!important}
- #formView,.result-actions,.privacy,.status,.footer,.browser-note{display:none!important}#result{display:block!important}
- .result-head{width:210mm!important;height:297mm!important;border:14mm solid #b88b18!important;background:#fffef9!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;break-after:page!important;page-break-after:always!important;position:relative!important}
- .result-head:before{content:"MONTHLY ARCHIVE · OCTOBER";position:absolute;top:20mm;left:18mm;right:18mm;height:15mm;border:1.5pt solid #b88b18;display:flex;align-items:center;padding-left:6mm;font-size:11pt;font-weight:800;letter-spacing:.15em;color:#735711}
- .result-head:after{content:"일독클 · OCTOBER 2026";position:absolute;bottom:8mm;left:0;right:0;text-align:center;font-size:9pt;font-weight:700;color:#fff}
- .result-head h2{font-size:37pt!important}.result-head .eyebrow{color:#8a6814!important}
- #resultItems .result-card{width:210mm!important;min-height:297mm!important;margin:0!important;padding:0!important;border:14mm solid #b88b18!important;border-radius:0!important;background:#fff!important;position:relative!important;overflow:hidden!important;break-after:page!important;page-break-after:always!important;box-shadow:none!important}
- #resultItems .result-card:before{content:"MONTHLY NOTE";position:absolute;top:16mm;left:9mm;font-size:9pt;font-weight:800;letter-spacing:.1em;color:#fff1c4}
- #resultItems .result-card:after{content:"일독클 · MONTHLY ARCHIVE · 2026.10";position:absolute;bottom:4mm;left:0;right:0;text-align:center;font-size:8.5pt;font-weight:700;color:#fff5d1}
- #resultItems .result-card img{position:absolute!important;top:24mm!important;left:7mm!important;width:168mm!important;height:103mm!important;object-fit:contain!important;object-position:center!important;background:#fffdf8!important;padding:1.5mm!important;border:1.5pt solid #b88b18!important}
- #resultItems .result-card .result-body{position:absolute!important;top:134mm!important;left:9mm!important;width:164mm!important;height:125mm!important;padding:0!important;background:repeating-linear-gradient(to bottom,transparent 0,transparent 12.5mm,rgba(184,139,24,.32) 12.5mm,rgba(184,139,24,.32) 12.8mm)!important}
- #resultItems .result-label{display:inline-block!important;background:#fffef9!important;border:1.2pt solid #b88b18!important;padding:3mm 4mm!important;margin:0 0 4mm!important;color:#684f10!important}
- #resultItems .result-question{display:block!important;margin:0 0 4mm!important;padding:3mm 4mm!important;background:#fff7da!important;border-left:3pt solid #b88b18!important;color:#51400d!important;font-size:9.5pt!important;line-height:1.55!important}
- #resultItems .result-title{font-size:17pt!important;margin:0 0 3mm!important;padding:0 2mm!important;background:rgba(255,255,255,.94)!important}
- #resultItems .result-text{font-size:10.5pt!important;line-height:12.8mm!important;padding:0 2mm!important;color:#333!important}
- #result>.result-card{width:210mm!important;min-height:297mm!important;margin:0!important;padding:0!important;border:14mm solid #b88b18!important;border-radius:0!important;background:#fff!important;position:relative!important;box-shadow:none!important}
- #result>.result-card:before{content:"MONTHLY QUESTIONS";position:absolute;top:16mm;left:9mm;right:9mm;height:15mm;border:1.5pt solid #b88b18;display:flex;align-items:center;padding-left:5mm;font-size:10pt;font-weight:800;letter-spacing:.12em;color:#684f10;background:#fffef9}
- #result>.result-card:after{content:"일독클 · OCTOBER 2026";position:absolute;bottom:4mm;left:0;right:0;text-align:center;font-size:8.5pt;font-weight:700;color:#fff5d1}
- #result>.result-card .result-required{position:relative!important;margin:0 9mm!important;padding:0 2mm!important;border:0!important;background:repeating-linear-gradient(to bottom,transparent 0,transparent 12.5mm,rgba(184,139,24,.32) 12.5mm,rgba(184,139,24,.32) 12.8mm)!important}
- #result>.result-card .result-required:nth-child(1){margin-top:39mm!important;min-height:65mm!important}
- #result>.result-card .result-required:nth-child(2){margin-top:6mm!important;min-height:65mm!important}
- #result>.result-card .result-required:nth-child(3){margin-top:6mm!important;min-height:62mm!important}
- #result>.result-card .result-label{display:none!important}
- #result>.result-card h3{display:inline-block!important;background:#fffef9!important;border:1.2pt solid #b88b18!important;padding:2.5mm 4mm!important;margin:0 0 3mm!important;font-size:14pt!important}
- #result>.result-card .print-question{display:block!important;background:#fff7da!important;border-left:3pt solid #b88b18!important;padding:2.5mm 4mm!important;margin:0 0 3mm!important;font-size:9.5pt!important;line-height:1.5!important;font-weight:700!important;color:#51400d!important}
- #result>.result-card .result-text{font-size:10.5pt!important;line-height:10.5mm!important;padding:0 2mm!important;color:#333!important}
-}
-</style>
-
-<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
-
-<style>
-/* October magazine edition: bright background, explicit light mode on iPhone */
-:root{color-scheme:only light!important;--bg:#f1f1f4!important;--card:#fcfcfd!important;--ink:#292b31!important;--line:#d9d9df!important;--accent:#777d89!important}
-html,body,.wrap,#result{background:#f1f1f4!important;color:#292b31!important;color-scheme:only light!important}
-.card,.result-card,.browser-note{background:#fcfcfd!important;color:#292b31!important;border-color:#d9d9df!important;box-shadow:0 9px 28px rgba(30,34,45,.045)!important}
-.eyebrow,.result-label{color:#727783!important}.hint,.sub,.status,.privacy,.footer,.result-question{color:#757981!important}
-.pick input{accent-color:#747985!important}.required{border-left:4px solid #8b909a!important}
-.req{background:#e7e8ed!important;color:#494d56!important}.fields{border-color:#d9d9df!important}
-input[type=text],textarea{border-color:#d1d3d9!important;background:#fff!important;color:#292b31!important;-webkit-text-fill-color:#292b31!important}
-.primary{background:#30323a!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
-.secondary{background:#dfe1e7!important;color:#30323a!important}.actions{background:linear-gradient(transparent,#f1f1f4 36%)!important}
-.result-head{padding:44px 8px 34px!important;text-align:left!important}.result-head h2{font-size:48px!important;letter-spacing:-2px!important}
-#resultItems .result-card{display:grid;grid-template-columns:47% 53%;padding:22px!important;gap:22px;min-height:330px;align-items:start;overflow:visible!important;border-radius:4px!important}
-#resultItems .result-card>img{width:100%!important;height:335px!important;max-height:none!important;object-fit:contain!important;border-radius:2px;background:#eef0f3!important;box-shadow:10px 10px 0 #e1e3e8!important}
-#resultItems .result-card .result-body{padding:14px 14px 14px 0!important;min-width:0;overflow-wrap:anywhere}
-#resultItems .result-label{display:block;letter-spacing:.08em!important;font-size:13px!important;font-weight:800!important;border-bottom:1px solid #aaaeb7;padding-bottom:10px;margin-bottom:13px}
-#resultItems .result-question{font-size:13px!important;line-height:1.6!important}
-#resultItems .result-title{font-size:22px!important;margin-top:16px!important}
-#resultItems .result-text{line-height:1.85!important;white-space:pre-wrap!important}
-#resultItems .result-card:not(:has(img)){grid-template-columns:1fr}
-#result>.result-card{border-radius:4px!important}
-@media(max-width:590px){#resultItems .result-card{display:flex;flex-direction:column;gap:0;padding:16px!important}#resultItems .result-card>img{height:290px!important}#resultItems .result-card .result-body{padding:25px 6px 12px!important;width:100%}.result-head h2{font-size:40px!important}}
-@media(prefers-color-scheme:dark){html,body,.wrap,#result{background:#f1f1f4!important;color:#292b31!important}.card,.result-card,.browser-note{background:#fcfcfd!important;color:#292b31!important}}
-@media print{
- @page{size:A4 portrait;margin:0}
- html,body,.wrap,#result{background:white!important}
- #formView,.result-actions,#pdfStatus,.footer{display:none!important}
- .result-head{page-break-after:always!important;break-after:page!important;height:297mm!important;width:210mm!important;padding:50mm 23mm!important;box-sizing:border-box!important;background:#f1f1f4!important;border:0!important;display:block!important}
- .result-head:before,.result-head:after{display:none!important}
- #resultItems .result-card{page-break-after:always!important;break-after:page!important;position:relative!important;width:210mm!important;height:297mm!important;min-height:0!important;box-sizing:border-box!important;border:0!important;padding:24mm 17mm!important;margin:0!important;display:flex!important;flex-direction:column!important;gap:12mm!important;background:#f1f1f4!important;overflow:hidden!important}
- #resultItems .result-card:before,#resultItems .result-card:after{display:none!important}
- #resultItems .result-card>img{position:static!important;width:100%!important;height:128mm!important;max-height:128mm!important;object-fit:contain!important;box-shadow:none!important;left:auto!important;top:auto!important;border:0!important}
- #resultItems .result-card .result-body{position:static!important;width:100%!important;height:auto!important;max-height:96mm!important;overflow:hidden!important;background:transparent!important;padding:0!important}
- #resultItems .result-label{background:none!important;color:#424650!important;border:0!important;border-bottom:1px solid #a3a6ad!important;padding:0 0 4mm!important;margin:0 0 5mm!important;font-size:12pt!important}
- #resultItems .result-question{border:0!important;background:none!important;color:#737783!important;padding:0!important;margin:0 0 5mm!important;font-size:10pt!important}
- #resultItems .result-title{font-size:19pt!important;background:none!important}
- #resultItems .result-text{font-size:11pt!important;line-height:1.8!important}
- #result>.result-card{width:210mm!important;min-height:297mm!important;height:297mm!important;overflow:hidden!important;border:0!important;background:#f1f1f4!important;padding:25mm 16mm!important;box-sizing:border-box!important}
- #result>.result-card:before,#result>.result-card:after{display:none!important}
- #result>.result-card .result-required{position:static!important;margin:0 0 12mm!important;padding:0!important;min-height:0!important;height:auto!important;background:none!important;border-top:1px solid #bfc0c5!important}
- #result>.result-card h3{background:transparent!important;border:0!important;font-size:16pt!important;margin:5mm 0 3mm!important;padding:0!important}
- #result>.result-card .print-question{background:none!important;border:0!important;padding:0!important;color:#757981!important}
- #result>.result-card .result-text{line-height:1.7!important}
-}
+:root{color-scheme:light only;--paper:#f6f5f1;--surface:#fffefa;--ink:#283548;--sub:#627183;--border:#d7dfe5;--blue:#456b96;--blue-dark:#2d5079;--sky:#e4e6ec;--ivory:#f4f1db}
+*,*:before,*:after{box-sizing:border-box}
+html{background:var(--paper)!important;color-scheme:light only!important}
+body{margin:0;background:var(--paper)!important;color:var(--ink)!important;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-text-size-adjust:100%;word-break:keep-all}
+button,input,textarea{font:inherit;color-scheme:light only!important}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+input[type=text],textarea{width:100%;background:#fff!important;color:#26384b!important;-webkit-text-fill-color:#26384b!important;border:1px solid #cdd5dc;border-radius:12px;outline:0;padding:12px 13px;font-size:15px;line-height:1.55;transition:border-color .15s,box-shadow .15s}
+input[type=text]:focus,textarea:focus{border-color:#6084ad;box-shadow:0 0 0 3px rgba(71,112,156,.12)}
+input::placeholder,textarea::placeholder{-webkit-text-fill-color:#9aa5af!important;color:#9aa5af!important;opacity:1}
+input[type=checkbox]{accent-color:#41698f;width:21px;height:21px;flex:none;margin:1px 0 0}
+textarea{min-height:105px;resize:vertical}
+button:disabled{opacity:.6;cursor:wait}
+.shell{max-width:750px;margin:0 auto;padding:0 17px 72px}
+.hero-shell{margin:18px 0 22px;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 13px 35px rgba(40,64,91,.11)}
+.ocean-cover{position:relative;isolation:isolate;height:355px;background:linear-gradient(180deg,#bdbec9 0%,#adafbe 22%,#999db9 43%,#7989ac 52%,#5173a0 57%,#4e77a5 67%,#6c9ebe 100%);color:#f6f1d8!important;overflow:hidden}
+.ocean-cover:before{content:"";position:absolute;inset:54% 0 0 0;z-index:-1;background:repeating-linear-gradient(180deg,rgba(36,75,113,.06) 0px,rgba(36,75,113,.06) 1px,transparent 2px,transparent 8px),linear-gradient(180deg,rgba(32,64,115,.15),transparent 20%,rgba(177,216,220,.14) 100%)}
+.ocean-cover:after{content:"";position:absolute;top:53.2%;left:0;right:0;height:2px;background:rgba(241,235,211,.16);box-shadow:0 14px 20px rgba(41,74,117,.19)}
+.cover-spine{position:absolute;top:0;bottom:0;left:0;width:30px;background:linear-gradient(90deg,#eae7ce,#f6f4e0 60%,#dddac6);z-index:2}
+.cover-spine:after{content:"2026  ·  ILDOKCLUB";position:absolute;white-space:nowrap;left:8px;bottom:27px;color:#506480;font-size:9px;letter-spacing:.22em;writing-mode:vertical-rl}
+.cover-micro{position:absolute;top:24px;left:52px;font-size:10px;letter-spacing:.24em;font-weight:700;color:rgba(251,248,224,.88)}
+.cover-script{position:absolute;top:85px;left:40px;right:10px;text-align:center;font-family:Georgia,"Times New Roman",serif;font-size:clamp(80px,22vw,150px);letter-spacing:-.075em;font-weight:400;font-style:italic;line-height:1.1;transform:rotate(-10deg);text-shadow:0 2px 3px rgba(44,64,98,.04)}
+.cover-rule{position:absolute;left:54px;right:25px;top:56%;height:1px;background:rgba(248,242,218,.16)}
+.cover-bottom{position:absolute;left:52px;bottom:31px;color:#fcf7dd;z-index:1}
+.cover-bottom strong{display:block;font-size:25px;letter-spacing:-.05em;font-weight:600}
+.cover-bottom span{display:block;font-size:10px;letter-spacing:.22em;margin-top:9px;color:#f2f0e1}
+.hero-note{padding:18px 22px 20px;background:#fffefa!important;color:#2b3a49!important}
+.hero-note h1{font-size:20px;letter-spacing:-.04em;margin:0 0 7px}
+.hero-note p{margin:0;color:var(--sub);font-size:13px;line-height:1.75}
+.heading{margin:30px 1px 13px}
+.heading .eyebrow{color:#6684a3;font-size:10px;font-weight:800;letter-spacing:.22em;margin-bottom:7px}
+.heading h2{font-size:22px;letter-spacing:-.055em;margin:0}
+.heading p{font-size:13px;color:var(--sub);line-height:1.7;margin:6px 0 0}
+.card{background:#fffefa!important;border:1px solid var(--border);border-radius:16px;padding:19px;margin:11px 0;box-shadow:0 3px 15px rgba(41,70,96,.025)}
+.field-title{font-size:15px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;display:flex;align-items:center;gap:7px}
+.must{display:inline-block;color:#416b99;background:#eaf1f7;font-size:10px;border-radius:99px;padding:4px 7px;font-weight:750;line-height:1;margin-left:2px}
+.prompt{font-size:13px;color:var(--sub);line-height:1.65;margin-bottom:11px}
+.card input[type=text],.card textarea{margin-top:0}
+.check-title{display:flex;gap:11px;align-items:flex-start;cursor:pointer}
+.check-copy{min-width:0;flex:1}
+.check-name{font-size:16px;font-weight:800;letter-spacing:-.035em;line-height:1.4}
+.check-question{color:var(--sub);font-size:12px;line-height:1.6;margin-top:5px}
+.extra-fields{display:none;border-top:1px dashed var(--border);padding-top:15px;margin-top:17px}
+.extra-fields.show{display:block}
+.extra-fields label{display:block;font-size:12px;font-weight:750;color:#5b6e83;margin:11px 0 5px}
+.photo-input{width:100%;font-size:12px;color:var(--sub)!important}
+.photo-preview{display:none;max-height:260px;max-width:100%;width:100%;object-fit:contain;margin-top:13px;background:#f0f3f6;border-radius:9px;padding:8px}
+.month-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.month-grid label{font-size:12px;font-weight:800;color:#5b7087}
+.month-grid input{margin-top:6px;padding:9px 10px;font-size:13px}
+.small-note{background:#edf3f7!important;border:1px solid #d7e4ed;color:#4e6984!important;padding:12px 14px;border-radius:12px;font-size:12px;line-height:1.75;margin:14px 0}
+.sticky-actions{position:sticky;bottom:0;margin-top:20px;padding:15px 0 max(13px,env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(246,245,241,.97) 25%,#f6f5f1 80%);z-index:3}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;border:1px solid transparent;border-radius:12px;padding:12px 17px;font-size:14px;font-weight:800;line-height:1.3;text-align:center;min-height:45px}
+.btn-main{background:#365b81!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.btn-soft{background:#e8eef3!important;color:#2e567c!important;-webkit-text-fill-color:#2e567c!important}
+.btn-outline{background:#fffefa!important;border-color:#ccd8e2;color:#3d617f!important;-webkit-text-fill-color:#3d617f!important}
+.btn-quiet{background:transparent!important;border-color:#e3d4d4;color:#90696d!important;-webkit-text-fill-color:#90696d!important}
+.btn-full{width:100%}
+.save-status{font-size:12px;color:#68819a;text-align:center;min-height:22px;margin:10px 0 0}
+.action-row{display:flex;gap:8px;flex-wrap:wrap;margin:17px 0}.action-row .btn{flex:1 1 130px}
+.fine{font-size:11px;color:#7f8d9b;line-height:1.7;text-align:center;margin:18px 10px}
+#resultView{display:none}
+.magazine-cover{height:540px;margin:18px 0 20px;border-radius:10px;box-shadow:0 13px 35px rgba(45,70,97,.12)}
+.magazine-cover .cover-script{font-size:clamp(100px,25vw,170px);top:140px}
+.magazine-cover .cover-bottom{bottom:46px}
+.cover-owner{margin-top:11px;font-size:13px;opacity:.94}
+.result-intro{background:#fffefa!important;border:1px solid var(--border);border-radius:16px;padding:26px 22px;margin:14px 0 20px}
+.result-intro .quote{font-size:24px;font-family:Georgia,"Apple SD Gothic Neo",serif;font-weight:500;line-height:1.45;color:#385b7e;letter-spacing:-.045em;margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.result-intro .caption{font-size:11px;letter-spacing:.18em;color:#7a91a7;font-weight:800}
+.result-section{margin:28px 0 12px;font-size:12px;letter-spacing:.12em;color:#748da3;font-weight:900}
+.feature{display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr);gap:25px;background:#fffefa!important;padding:25px;border:1px solid #dce3e9;margin:13px 0;border-radius:14px;align-items:start}
+.feature.no-photo{grid-template-columns:1fr}
+.feature-photo{width:100%;height:305px;display:flex;align-items:center;justify-content:center;background:linear-gradient(140deg,#e5e8ed,#eef2f5);padding:8px;box-shadow:12px 12px 0 #e5e8ee}
+.feature-photo img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
+.feature-copy{min-width:0}
+.feature-kicker{font-size:10px;letter-spacing:.14em;color:#7790a6;font-weight:900;line-height:1.5}
+.feature-title{font-size:21px;line-height:1.4;letter-spacing:-.055em;font-weight:850;margin:10px 0 13px}
+.feature-q{border-top:1px solid #b8c7d4;border-bottom:1px solid #e0e6ec;font-size:12px;color:#64798c;line-height:1.65;padding:10px 0;margin-bottom:14px}
+.feature-description{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.9;color:#405467}
+.timeline{background:#fffefa!important;border:1px solid #dce3e9;border-radius:14px;padding:24px 22px;margin:16px 0}
+.timeline-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px}
+.timeline-item{border-top:1px solid #cad7e2;padding-top:9px}
+.timeline-month{color:#7594af;font-size:11px;letter-spacing:.13em;font-weight:900}
+.timeline-text{font-size:13px;line-height:1.7;margin-top:5px;white-space:pre-wrap;overflow-wrap:anywhere}
+.reflect-card{background:#fffefa!important;border:1px solid #dce3e9;border-radius:14px;margin:12px 0;padding:23px 22px}
+.reflect-num{font-size:11px;color:#8095a8;font-weight:900;letter-spacing:.15em}
+.reflect-card h3{font-size:20px;margin:9px 0 9px;letter-spacing:-.045em}
+.reflect-card .question{color:#58728c;font-size:13px;line-height:1.7;padding-bottom:13px;border-bottom:1px solid #c9d6e1}
+.reflect-card .answer{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.9;margin-top:13px}
+#imageOverlay{display:none;position:fixed;inset:0;background:#e9edf1!important;z-index:100;overflow-y:auto;color:#26384b!important;padding:12px 12px 36px}
+.overlay-top{max-width:580px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.overlay-top .btn{min-height:37px;padding:8px 13px}
+.overlay-hint{max-width:580px;margin:10px auto 14px;color:#576d82;font-size:12px;line-height:1.6}
+#pageImage{display:block;max-width:580px;width:100%;height:auto;margin:0 auto;background:#fff;box-shadow:0 5px 22px rgba(25,41,58,.17);-webkit-user-select:auto;user-select:auto;-webkit-touch-callout:default}
+.overlay-nav{max-width:580px;margin:15px auto;display:flex;justify-content:center;gap:10px;align-items:center}
+.overlay-nav .btn{min-width:100px}
+#overlayCounter{font-size:13px;color:#5d7790;font-weight:800;min-width:70px;text-align:center}
+@media(max-width:580px){.feature{grid-template-columns:1fr;gap:20px;padding:19px}.feature-photo{height:285px;box-shadow:8px 8px 0 #e5e8ee}.magazine-cover{height:460px}.cover-script{top:100px}.month-grid{gap:9px}.hero-note{padding:17px}}
+@media(max-width:360px){.month-grid,.timeline-grid{grid-template-columns:1fr}.cover-script{font-size:75px}.cover-bottom strong{font-size:21px}}
+@media(prefers-color-scheme:dark){html,body,.shell{background:#f6f5f1!important;color:#283548!important}.card,.hero-note,.result-intro,.feature,.timeline,.reflect-card{background:#fffefa!important;color:#283548!important}input[type=text],textarea{background:#fff!important;color:#26384b!important;-webkit-text-fill-color:#26384b!important}}
+@media print{.shell{max-width:100%}#formView,.action-row,.fine,.result-actions,#imageOverlay{display:none!important}#resultView{display:block!important}.feature,.timeline,.reflect-card,.result-intro{break-inside:avoid}.magazine-cover{page-break-after:always;height:90vh}}
 </style>
 </head>
-<body><div class="wrap">
+<body>
+<div class="shell">
 <section id="formView">
-<div class="hero"><div class="eyebrow">MONTHLY ARCHIVE · OCTOBER 2026</div><h1>나의 10월 한 페이지</h1><div class="sub">이번 달에 기억하고 싶은 것만 골라 사진과 짧은 글로 남겨보세요. 모든 항목을 채울 필요는 없습니다.</div></div>
-<div class="card required"><b>이름 또는 닉네임</b><span class="req">필수</span><input type="text" id="nickname" placeholder="예: 영수"></div>
-<div class="section-title">이번 달에 남기고 싶은 것</div><div id="optional"></div>
-<div class="section-title">이번 달을 돌아보며</div>
-<div class="card required"><b>💭 이번 달의 나</b><span class="req">필수</span><div class="hint">이번 달, 나는 무엇에 가장 많은 시간과 마음을 썼나요?</div><textarea id="monthlyQ1" placeholder="10월의 나를 돌아보며 적어보세요."></textarea></div>
-<div class="card required"><b>🌿 마음의 휴식</b><span class="req">필수</span><div class="hint">이번 달, 내 마음의 휴식을 위해 어떤 시간을 보냈나요?</div><textarea id="monthlyQ2" placeholder="나를 쉬게 해준 시간이나 순간을 적어보세요."></textarea></div>
-<div class="card required"><b>🌙 다음 달의 나</b><span class="req">필수</span><div class="hint">11월이 끝났을 때 ‘이것 하나는 잘했다’고 말하고 싶은 것은 무엇인가요?</div><textarea id="nextMe" placeholder="다음 달의 나에게 한 가지 약속을 남겨보세요."></textarea></div>
-<div id="saveStatus" class="status">자동 저장 켜짐</div><div class="actions"><button class="primary" onclick="makeResult()">✨ 나의 10월 완성하기</button></div>
-<button class="danger" onclick="clearSaved()">저장된 내용 모두 지우기</button>
-<div class="privacy">작성 내용과 사진은 이 기기의 브라우저 안에만 저장되며 다른 사람에게 자동으로 전송되지 않습니다.</div>
-<div class="browser-note">📌 PDF 저장은 카카오톡 내부 브라우저에서 제한될 수 있습니다. <b>처음부터 Chrome/Safari로 열어 작성</b>하는 것을 권장합니다.<div style="margin-top:5px">※ iPhone/Samsung Internet의 강제 다크모드에서도 밝은 화면을 유지하도록 설정했습니다. 브라우저가 자체적으로 색상을 강제 변환하는 경우 Chrome/Safari의 라이트 모드에서 가장 정확하게 표시됩니다.</div></div>
+  <header class="hero-shell">
+    <div class="ocean-cover" aria-label="하늘과 푸른 바다를 닮은 2026 연말 회고 표지">
+      <div class="cover-spine"></div><div class="cover-micro">일.독.클 · YEAR END ARCHIVE</div>
+      <div class="cover-script">2026</div><div class="cover-rule"></div>
+      <div class="cover-bottom"><strong>한 해를 담다</strong><span>what's in my book · ANNUAL REFLECTION</span></div>
+    </div>
+    <div class="hero-note"><h1>2026년, 나의 한 해</h1><p>한 해 동안 마음에 남은 장면들을 모아 나만의 작은 기록집을 만들어보세요. 원하는 항목만 골라 작성해도 괜찮아요.</p></div>
+  </header>
+  <div class="small-note">📱 <b>PDF로 보관할 분은 처음부터 Chrome 또는 Safari에서 열어 작성하는 것을 권장해요.</b> 카카오톡 내부 브라우저에서는 PDF 파일 저장이 제한될 수 있어요.</div>
+  <div class="heading"><div class="eyebrow">01 · MY YEAR</div><h2>올해의 한 문장</h2><p>이 한 줄은 나만의 2026년 기록집 첫 장에 담겨요.</p></div>
+  <div class="card"><div class="field-title">이름 또는 닉네임 <span class="must">필수</span></div><input id="nickname" type="text" placeholder="예: 영수" autocomplete="off"></div>
+  <div class="card"><div class="field-title">2026년을 한 문장으로 표현한다면? <span class="must">필수</span></div><textarea id="oneLine" rows="2" placeholder="예: 새로운 사람과 경험으로 조금 더 넓어진 한 해" style="min-height:80px"></textarea></div>
+
+  <div class="heading"><div class="eyebrow">02 · MEMORIES</div><h2>올해의 기억들</h2><p>기억하고 싶은 주제만 체크해 사진과 글을 남겨보세요. 선택 항목은 모두 자유예요.</p></div>
+  <div id="optionalItems"></div>
+
+  <div class="heading"><div class="eyebrow">03 · TWELVE MONTHS</div><h2>열두 달의 한 줄</h2><p>매달의 작은 기억을 한 줄씩 적어보고 싶다면 선택해보세요.</p></div>
+  <div class="card"><label class="check-title" for="timelineOn"><input id="timelineOn" type="checkbox"><span class="check-copy"><span class="check-name">🗓️ 1월부터 12월까지 기록하기</span><span class="check-question" style="display:block">모든 달을 채우지 않아도 괜찮아요.</span></span></label><div id="timelineFields" class="extra-fields"><div id="monthInputs" class="month-grid"></div></div></div>
+
+  <div class="heading"><div class="eyebrow">04 · REFLECTION</div><h2>한 해를 돌아보며</h2><p>올해를 정리하고 내년을 맞이하는 세 가지 질문이에요.</p></div>
+  <div class="card"><div class="field-title">💭 올해 가장 잘한 일 <span class="must">필수</span></div><div class="prompt">2026년, 스스로에게 가장 칭찬해주고 싶은 일은 무엇인가요?</div><textarea id="best" placeholder="사소한 변화여도 좋아요."></textarea></div>
+  <div class="card"><div class="field-title">🌱 올해가 내게 남긴 것 <span class="must">필수</span></div><div class="prompt">올해를 지나오며 달라진 생각이나 새롭게 배운 점은 무엇인가요?</div><textarea id="learned" placeholder="기억에 남는 경험이나 생각을 적어보세요."></textarea></div>
+  <div class="card"><div class="field-title">🌙 2027년의 나에게 <span class="must">필수</span></div><div class="prompt">내년 이맘때 어떤 모습이길 바라나요? 그리고 지금 시작할 수 있는 작은 일은 무엇인가요?</div><textarea id="future" placeholder="내년의 나에게 전하고 싶은 말을 적어보세요."></textarea></div>
+  <div class="save-status" id="saveStatus" aria-live="polite">이 브라우저에 자동 저장됩니다.</div>
+  <div class="sticky-actions"><button id="finishBtn" type="button" class="btn btn-main btn-full">나의 2026년 기록집 완성하기</button></div>
+  <button id="clearBtn" type="button" class="btn btn-quiet btn-full">이 기기에 저장된 내용 초기화</button>
+  <div class="fine">사진과 글은 별도의 서버로 전송되지 않고, 현재 사용 중인 브라우저에 저장됩니다. 브라우저나 기기를 바꾸면 기록이 자동으로 옮겨지지 않습니다.</div>
 </section>
-<section id="result">
-<div class="result-head"><div class="eyebrow">MY OCTOBER · 2026</div><h2>나의 10월</h2><div id="nameDisplay" class="name-display"></div></div>
-<div id="resultItems"></div>
-<div class="result-card">
-<div class="result-required"><div class="result-label">MONTHLY QUESTION 01</div><h3>💭 이번 달의 나</h3><div class="print-question">이번 달, 나는 무엇에 가장 많은 시간과 마음을 썼나요?</div><div id="rQ1" class="result-text"></div></div>
-<div class="result-required"><div class="result-label">MONTHLY QUESTION 02</div><h3>🌿 마음의 휴식</h3><div class="print-question">이번 달, 내 마음의 휴식을 위해 어떤 시간을 보냈나요?</div><div id="rQ2" class="result-text"></div></div>
-<div class="result-required"><div class="result-label">NEXT MONTH</div><h3>🌙 다음 달의 나</h3><div class="print-question">11월이 끝났을 때 ‘이것 하나는 잘했다’고 말하고 싶은 것은 무엇인가요?</div><div id="rNext" class="result-text"></div></div>
+
+<section id="resultView">
+  <div class="ocean-cover magazine-cover"><div class="cover-spine"></div><div class="cover-micro">일.독.클 · MY YEAR 2026</div><div class="cover-script">2026</div><div class="cover-rule"></div><div class="cover-bottom"><strong>한 해를 담다</strong><span>what's in my book · ANNUAL REFLECTION</span><div class="cover-owner" id="coverOwner"></div></div></div>
+  <div class="result-intro"><div class="caption">MY YEAR IN ONE SENTENCE</div><div class="quote" id="resultOneLine"></div></div>
+  <div id="timelineResult"></div>
+  <div class="result-section">MY 2026 MEMORIES</div><div id="featureResult"></div>
+  <div class="result-section">LOOKING BACK · LOOKING FORWARD</div><div id="reflectionResult"></div>
+  <div class="action-row result-actions"><button id="editBtn" class="btn btn-soft">← 수정하기</button><button id="imageBtn" class="btn btn-outline">이미지로 보기</button><button id="pdfBtn" class="btn btn-main">PDF 저장 / 공유</button></div>
+  <div id="exportStatus" class="save-status" aria-live="polite"></div>
+  <div class="fine">PDF 생성에는 인터넷이 필요하지 않지만, 카카오톡 브라우저는 저장을 제한할 수 있어요. 그럴 땐 이미지로 보기를 이용하거나 Chrome/Safari에서 처음부터 작성해 주세요.</div>
+</section>
 </div>
-<div class="result-actions"><button class="secondary" onclick="editAgain()">← 수정하기</button><button class="secondary" id="pdfBtn" onclick="downloadPDF()">PDF 파일 만들기</button></div>
-<div id="pdfStatus" class="status"></div><div class="footer">일독클 · Monthly Reflection · 2026.10</div>
-</section></div>
+
+<div id="imageOverlay" role="dialog" aria-modal="true" aria-label="이미지로 보는 연말 회고 기록집">
+  <div class="overlay-top"><strong>2026 연말 기록집</strong><button id="closeOverlay" class="btn btn-soft">닫기 ✕</button></div>
+  <div class="overlay-hint">페이지 이미지를 길게 눌러 저장하거나 공유해보세요. 일부 카카오톡 브라우저에서는 사진 저장도 제한될 수 있어요.</div>
+  <img id="pageImage" alt="연말 회고 기록집의 한 페이지">
+  <div class="overlay-nav"><button class="btn btn-outline" id="prevPage">이전</button><span id="overlayCounter">1 / 1</span><button class="btn btn-outline" id="nextPage">다음</button></div>
+</div>
 <script>
-const KEY='ildokclub_2026_10_v1';
-const items=[
-['content','🎬','이달의 콘텐츠','이번 달 가장 기억에 남은 책·영화·음악·전시 등은?'],
-['item','🛍️','이달의 잘 산 것','이번 달 가장 만족스러웠던 소비는?'],
-['place','📍','이달의 장소','이번 달 가장 기억에 남는 장소는 어디인가요?'],
-['moment','✨','이달의 순간','이번 달 중 다시 꺼내보고 싶은 순간은?'],
-['person','🫂','이달의 사람','이번 달 기억에 남거나 고마웠던 사람은?'],
-['change','🌱','이달의 변화','한 달 전의 나와 비교해 달라진 것이 있다면?'],
-['challenge','🎯','이달의 도전','이번 달 해보고 싶었던 것은 무엇이고, 해보니 어땠나요?']
+'use strict';
+const STORAGE_KEY='ildokclub_annual_reflection_2026_v1';
+const topics=[
+ {id:'moment',emoji:'✨',label:'올해의 순간',q:'2026년, 지금도 선명하게 떠오르는 순간은 언제인가요?'},
+ {id:'content',emoji:'📚',label:'올해의 콘텐츠',q:'올해 내 생각에 오래 남은 책·영화·음악·전시는 무엇인가요?'},
+ {id:'place',emoji:'📍',label:'올해의 장소',q:'올해 가장 기억에 남거나 다시 가고 싶은 장소는 어디인가요?'},
+ {id:'person',emoji:'🫂',label:'올해의 사람',q:'올해 유난히 고마웠던 사람이나 기억에 남은 만남은 무엇인가요?'},
+ {id:'change',emoji:'🌱',label:'올해의 변화',q:'1년 전의 나와 비교해 가장 달라진 점은 무엇인가요?'},
+ {id:'challenge',emoji:'🎯',label:'올해의 도전',q:'올해 새롭게 시작했거나 용기 내어 해본 일은 무엇인가요?'},
+ {id:'comfort',emoji:'🕊️',label:'올해의 쉼',q:'올해 지친 나에게 위로가 되어준 순간이나 습관은 무엇인가요?'},
+ {id:'purchase',emoji:'🛍️',label:'올해 잘 산 것',q:'올해의 소비 중 가장 만족스러웠던 것은 무엇인가요?'}
 ];
-const $=id=>document.getElementById(id), optional=$('optional');
-items.forEach(([id,icon,title,q])=>optional.insertAdjacentHTML('beforeend',`<div class="card"><div class="pick"><input type="checkbox" id="c_${id}"><div><label for="c_${id}">${icon} ${title}</label><div class="hint">${q}</div></div></div><div class="fields" id="f_${id}"><div class="photo"><input type="file" id="p_${id}" accept="image/*"><img class="preview" id="pv_${id}"></div><input type="text" id="t_${id}" placeholder="제목 또는 이름"><textarea id="d_${id}" placeholder="왜 기억에 남았나요? 짧게 적어보세요."></textarea></div></div>`));
-let timer;
-function toggle(id){$('f_'+id).classList.toggle('on',$('c_'+id).checked)}
-function saveSoon(){clearTimeout(timer);$('saveStatus').textContent='입력 중…';timer=setTimeout(saveAll,300)}
-function resizeImage(url,max=1400,q=.82){return new Promise(resolve=>{const i=new Image();i.onload=()=>{let w=i.width,h=i.height;if(Math.max(w,h)>max){const s=max/Math.max(w,h);w=Math.round(w*s);h=Math.round(h*s)}const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(i,0,0,w,h);resolve(c.toDataURL('image/jpeg',q))};i.src=url})}
-function handlePhoto(id){const f=$('p_'+id).files[0],img=$('pv_'+id);if(!f)return;const r=new FileReader();r.onload=async e=>{img.src=await resizeImage(e.target.result);img.style.display='block';saveAll()};r.readAsDataURL(f)}
-function data(){const d={nickname:$('nickname').value,q1:$('monthlyQ1').value,q2:$('monthlyQ2').value,next:$('nextMe').value,items:{}};items.forEach(([id])=>{const p=$('pv_'+id);d.items[id]={checked:$('c_'+id).checked,title:$('t_'+id).value,desc:$('d_'+id).value,photo:p.src&&p.style.display!=='none'?p.src:''}});return d}
-function saveAll(){try{localStorage.setItem(KEY,JSON.stringify(data()));$('saveStatus').textContent='자동 저장됨 · '+new Date().toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit'})}catch(e){$('saveStatus').textContent='사진 용량이 커서 일부 사진은 저장되지 않을 수 있어요.'}}
-function restore(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(!d)return;$('nickname').value=d.nickname||'';$('monthlyQ1').value=d.q1||'';$('monthlyQ2').value=d.q2||'';$('nextMe').value=d.next||'';items.forEach(([id])=>{const x=(d.items||{})[id]||{};$('c_'+id).checked=!!x.checked;$('t_'+id).value=x.title||'';$('d_'+id).value=x.desc||'';toggle(id);if(x.photo){$('pv_'+id).src=x.photo;$('pv_'+id).style.display='block'}});$('saveStatus').textContent='이전에 작성하던 내용을 불러왔어요.'}catch(e){}}
-function clearSaved(){if(confirm('저장된 10월 회고 내용을 모두 지울까요?')){localStorage.removeItem(KEY);location.reload()}}
-function esc(s){return(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
-function makeResult(){saveAll();const nick=$('nickname').value.trim(),q1=$('monthlyQ1').value.trim(),q2=$('monthlyQ2').value.trim(),nx=$('nextMe').value.trim();if(!nick||!q1||!q2||!nx){alert('이름/닉네임과 세 가지 필수 회고를 작성해주세요.');return}let out='';items.forEach(([id,icon,title,q])=>{if(!$('c_'+id).checked)return;const t=$('t_'+id).value.trim(),d=$('d_'+id).value.trim(),p=$('pv_'+id),src=p.src&&p.style.display!=='none'?p.src:'';out+=`<div class="result-card">${src?`<img src="${src}">`:''}<div class="result-body"><div class="result-label">${icon} ${title}</div><div class="result-question">${esc(q)}</div>${t?`<div class="result-title">${esc(t)}</div>`:''}${d?`<div class="result-text">${esc(d)}</div>`:''}</div></div>`});$('resultItems').innerHTML=out||'<div class="card"><div class="sub">선택 항목 없이 필수 회고만 담았습니다.</div></div>';$('rQ1').textContent=q1;$('rQ2').textContent=q2;$('rNext').textContent=nx;$('nameDisplay').textContent=nick+'의 10월';$('formView').style.display='none';$('result').style.display='block';scrollTo(0,0)}
-function editAgain(){$('result').style.display='none';$('formView').style.display='block';scrollTo(0,0)}
-items.forEach(([id])=>{$('c_'+id).addEventListener('change',()=>{toggle(id);saveAll()});$('p_'+id).addEventListener('change',()=>handlePhoto(id));$('t_'+id).addEventListener('input',saveSoon);$('d_'+id).addEventListener('input',saveSoon)});
-['nickname','monthlyQ1','monthlyQ2','nextMe'].forEach(id=>$(id).addEventListener('input',saveSoon));
-restore();
+const questions=[
+ {key:'best',head:'올해 가장 잘한 일',num:'01',prompt:'2026년, 스스로에게 가장 칭찬해주고 싶은 일은 무엇인가요?'},
+ {key:'learned',head:'올해가 내게 남긴 것',num:'02',prompt:'올해를 지나오며 달라진 생각이나 새롭게 배운 점은 무엇인가요?'},
+ {key:'future',head:'2027년의 나에게',num:'03',prompt:'내년 이맘때 어떤 모습이길 바라나요? 그리고 지금 시작할 수 있는 작은 일은 무엇인가요?'}
+];
+const $=id=>document.getElementById(id);
+const escapeHtml=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cleanName=s=>String(s||'나').replace(/[\\/:*?"<>|\r\n]/g,'_').slice(0,40);
 
-async function downloadPDF(){
- const button=$('pdfBtn'),status=$('pdfStatus'),old=button.textContent;
- let root=null;
- try{
-  if(!window.html2canvas||!window.jspdf)throw Error('PDF 라이브러리 로딩에 실패했습니다. 인터넷 연결을 확인해주세요.');
-  button.disabled=true;button.textContent='PDF 제작 중…';status.textContent='사진과 글을 PDF에 담고 있어요.';
-  const name=($('nickname').value||'나').trim().replace(/[\\/:*?"<>|]/g,'_');
-  root=document.createElement('div');root.style.cssText='position:fixed;left:-15000px;top:0;width:794px;background:#f1f1f4;color:#303137;z-index:-1;font-family:-apple-system,BlinkMacSystemFont,Apple SD Gothic Neo,Noto Sans KR,sans-serif;';
-  document.body.appendChild(root);
-  function page(){const el=document.createElement('div');el.style.cssText='box-sizing:border-box;width:794px;height:1123px;position:relative;background:linear-gradient(135deg,#fbfbfc,#e9e9ee);padding:66px 60px;overflow:hidden;color:#303137;';const f=document.createElement('div');f.style.cssText='position:absolute;left:60px;right:60px;bottom:43px;padding-top:12px;border-top:1px solid #bfc0c5;font-size:12px;letter-spacing:2px;color:#777980;';f.textContent='IL.DOK.CL   /   OCTOBER 2026';el.appendChild(f);root.appendChild(el);return el}
-  const cover=page();cover.innerHTML+='<div style="font-size:14px;font-weight:700;letter-spacing:5px">MONTHLY ARCHIVE</div><div style="height:690px;display:flex;flex-direction:column;justify-content:center"><div style="font-size:16px;letter-spacing:5px;color:#83858d">2026 · OCTOBER</div><div style="font-size:78px;font-weight:750;letter-spacing:-4px;margin-top:16px">나의 10월</div><div style="width:100%;height:1px;background:#94969e;margin:28px 0"></div><div style="font-size:25px">'+esc(name)+'의 한 달</div></div>';
-  const cards=[...document.querySelectorAll('#resultItems .result-card')];
-  for(const card of cards){
-   const pg=page();
-   const label=card.querySelector('.result-label')?.textContent||'';
-   const question=card.querySelector('.result-question')?.textContent||'';
-   const title=card.querySelector('.result-title')?.textContent||'';
-   const desc=card.querySelector('.result-text')?.textContent||'';
-   const header=document.createElement('div');header.style.cssText='font-size:14px;font-weight:800;letter-spacing:3px;color:#7d8088;margin-bottom:22px';header.textContent='OCTOBER / '+label;pg.appendChild(header);
-   const photo=card.querySelector('img');
-   if(photo){
-    // Calculate explicit rendered dimensions: html2canvas in mobile WebViews may
-    // stretch an img with width:100% + height:100% despite object-fit:contain.
-    const frame=document.createElement('div');
-    frame.style.cssText='width:100%;height:500px;display:flex;justify-content:center;align-items:center;background:#fff;border:1px solid #d5d6da;box-shadow:14px 14px 0 #e1e1e6;box-sizing:border-box;overflow:hidden;';
-    const image=document.createElement('img');image.src=photo.src;
-    const naturalW=photo.naturalWidth||1, naturalH=photo.naturalHeight||1;
-    const boxW=670,boxH=496; // inside the PDF page's 674px-wide image frame
-    const scale=Math.min(boxW/naturalW,boxH/naturalH);
-    const displayW=Math.max(1,Math.round(naturalW*scale));
-    const displayH=Math.max(1,Math.round(naturalH*scale));
-    image.width=displayW;image.height=displayH;
-    image.style.cssText=`display:block;width:${displayW}px!important;height:${displayH}px!important;max-width:none!important;max-height:none!important;object-fit:fill;flex:none;`;
-    frame.appendChild(image);pg.appendChild(frame)
-   }
-   const text=document.createElement('div');text.style.cssText='padding-top:28px;';text.innerHTML='<div style="font-size:27px;font-weight:800;margin-bottom:14px;border-bottom:1px solid #9c9ea5;padding-bottom:12px">'+esc(title||label)+'</div><div style="font-size:16px;line-height:1.7;color:#61636b;margin-bottom:13px">'+esc(question)+'</div><div style="font-size:19px;line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere">'+esc(desc)+'</div>';pg.appendChild(text);
-  }
-  const final=page();final.innerHTML+='<div style="font-size:15px;letter-spacing:4px;font-weight:700">REFLECTION / OCTOBER</div><h1 style="font-size:42px;margin:24px 0 38px">이번 달의 기록</h1>';
-  const qs=[['이번 달의 나','이번 달, 나는 무엇에 가장 많은 시간과 마음을 썼나요?',$('rQ1').textContent],['마음의 휴식','이번 달, 내 마음의 휴식을 위해 어떤 시간을 보냈나요?',$('rQ2').textContent],['다음 달의 나','11월이 끝났을 때 ‘이것 하나는 잘했다’고 말하고 싶은 것은 무엇인가요?',$('rNext').textContent]];
-  qs.forEach(([h,q,a])=>{const section=document.createElement('div');section.style.cssText='padding:16px 0 24px;border-top:1px solid #bfc0c5;margin-bottom:16px';section.innerHTML='<h2 style="font-size:24px;margin:0 0 10px">'+esc(h)+'</h2><div style="font-size:16px;color:#73757c;margin-bottom:13px;line-height:1.6">'+esc(q)+'</div><div style="font-size:18px;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere">'+esc(a)+'</div>';final.appendChild(section)});
-  await Promise.all([...root.querySelectorAll('img')].map(i=>i.complete?Promise.resolve():new Promise(ok=>{i.onload=ok;i.onerror=ok})));
-  const {jsPDF}=window.jspdf;const pdf=new jsPDF({orientation:'portrait',unit:'mm',format:'a4'});
-  const pages=[...root.children];for(let k=0;k<pages.length;k++){if(k)pdf.addPage();const canvas=await html2canvas(pages[k],{scale:1.6,backgroundColor:'#f1f1f4',logging:false});pdf.addImage(canvas.toDataURL('image/jpeg',0.9),'JPEG',0,0,210,297,undefined,'FAST');status.textContent=`PDF 제작 중… ${k+1}/${pages.length}`}
-  const blob=pdf.output('blob'),filename=`${name}_10월_월말회고.pdf`;
-  const file=new File([blob],filename,{type:'application/pdf'});
-  if(navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
-   try{await navigator.share({files:[file],title:'10월 월말회고'});status.textContent='PDF 공유를 완료했습니다.';return}catch(e){if(e.name==='AbortError'){status.textContent='공유가 취소되었습니다.';return}}
-  }
-  const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
-  status.textContent='PDF 다운로드를 요청했습니다. 브라우저의 다운로드 목록을 확인해주세요.';
- }catch(e){console.error(e);status.textContent='PDF를 만들지 못했습니다: '+e.message;alert('PDF 생성이 어렵습니다. Chrome 또는 Safari에서 다시 시도해주세요. 작성은 처음부터 외부 브라우저에서 하는 것이 안전합니다.');}
- finally{if(root)root.remove();button.disabled=false;button.textContent=old}
+// Optional topic cards
+for(const t of topics){
+ const card=document.createElement('div');card.className='card';
+ card.innerHTML=`<label class="check-title" for="on_${t.id}"><input id="on_${t.id}" type="checkbox"><span class="check-copy"><span class="check-name">${t.emoji} ${t.label}</span><span class="check-question" style="display:block">${escapeHtml(t.q)}</span></span></label><div class="extra-fields" id="extra_${t.id}"><label for="pic_${t.id}">사진 (선택)</label><input id="pic_${t.id}" class="photo-input" type="file" accept="image/*"><img id="preview_${t.id}" class="photo-preview" alt="선택한 사진 미리보기"><label for="title_${t.id}">제목 · 이름 · 장소</label><input id="title_${t.id}" type="text" placeholder="예: 오래 기억할 하루"><label for="desc_${t.id}">짧은 기록</label><textarea id="desc_${t.id}" placeholder="올해 이 기억이 특별했던 이유를 적어주세요."></textarea></div>`;
+ $('optionalItems').appendChild(card);
 }
+for(let m=1;m<=12;m++){
+ const box=document.createElement('div');box.innerHTML=`<label for="month_${m}">${String(m).padStart(2,'0')}월</label><input type="text" id="month_${m}" maxlength="100" placeholder="이달에 남은 한 장면">`;
+ $('monthInputs').appendChild(box);
+}
+let saveTimer=null, currentImagePages=[],currentPage=0;
+function toggle(id){$('extra_'+id).classList.toggle('show',$('on_'+id).checked)}
+function toggleTimeline(){$('timelineFields').classList.toggle('show',$('timelineOn').checked)}
+function photoFor(id){const el=$('preview_'+id);return el.style.display==='block'&&el.getAttribute('src')?el.getAttribute('src'):''}
+function getData(){
+ const d={nickname:$('nickname').value,oneLine:$('oneLine').value,best:$('best').value,learned:$('learned').value,future:$('future').value,timelineOn:$('timelineOn').checked,months:{},topics:{}};
+ for(let i=1;i<=12;i++)d.months[i]=$('month_'+i).value;
+ for(const t of topics)d.topics[t.id]={on:$('on_'+t.id).checked,title:$('title_'+t.id).value,desc:$('desc_'+t.id).value,photo:photoFor(t.id)};
+ return d;
+}
+function setStatus(msg){$('saveStatus').textContent=msg}
+function save(){
+ try{localStorage.setItem(STORAGE_KEY,JSON.stringify(getData()));setStatus('이 기기에 자동 저장됨 · '+new Date().toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit'}));return true}
+ catch(e){setStatus('⚠️ 저장 공간이 부족해 일부 기록이 저장되지 않을 수 있어요. 사진 수를 줄여주세요.');return false}
+}
+function queueSave(){clearTimeout(saveTimer);saveTimer=setTimeout(save,300)}
+function photoResize(file){return new Promise((resolve,reject)=>{
+  const rd=new FileReader();rd.onerror=()=>reject(Error('사진을 읽을 수 없습니다.'));
+  rd.onload=()=>{const im=new Image();im.onload=()=>{
+   const max=1400,scale=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));
+   const cw=Math.max(1,Math.round(im.naturalWidth*scale)),ch=Math.max(1,Math.round(im.naturalHeight*scale));
+   const canvas=document.createElement('canvas');canvas.width=cw;canvas.height=ch;
+   const ctx=canvas.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,cw,ch);ctx.drawImage(im,0,0,cw,ch);
+   resolve(canvas.toDataURL('image/jpeg',.78));
+  };im.onerror=()=>reject(Error('지원하지 않는 사진 형식입니다.'));im.src=rd.result};rd.readAsDataURL(file)
+ })}
+async function onPhoto(id){const file=$('pic_'+id).files[0];if(!file)return;setStatus('사진 크기를 조정하고 있어요…');try{
+ const src=await photoResize(file),preview=$('preview_'+id);preview.src=src;preview.style.display='block';save();
+}catch(e){alert(e.message);setStatus('사진을 불러오지 못했어요.')}}
+function restore(){try{const data=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null');if(!data)return;
+ for(const key of ['nickname','oneLine','best','learned','future'])$(key).value=data[key]||'';
+ $('timelineOn').checked=!!data.timelineOn;toggleTimeline();
+ for(let m=1;m<=12;m++)$('month_'+m).value=(data.months||{})[m]||'';
+ for(const t of topics){const item=(data.topics||{})[t.id]||{};$('on_'+t.id).checked=!!item.on;toggle(t.id);$('title_'+t.id).value=item.title||'';$('desc_'+t.id).value=item.desc||'';if(item.photo){$('preview_'+t.id).src=item.photo;$('preview_'+t.id).style.display='block'}}
+ setStatus('이전에 작성한 2026년 기록을 불러왔어요.');
+}catch(e){setStatus('저장된 내용을 불러오지 못했어요.')}}
+function showResult(){
+ clearTimeout(saveTimer);save();const data=getData();
+ if(!data.nickname.trim()||!data.oneLine.trim()||!data.best.trim()||!data.learned.trim()||!data.future.trim()){
+  alert('닉네임, 올해의 한 문장, 그리고 필수 질문 세 가지를 작성해주세요.');return false;
+ }
+ $('coverOwner').textContent=data.nickname.trim()+'의 2026년';$('resultOneLine').textContent=data.oneLine.trim();
+ const entries=Array.from({length:12},(_,i)=>({month:i+1,text:(data.months||{})[i+1]||''})).filter(x=>x.text.trim());
+ $('timelineResult').innerHTML=data.timelineOn&&entries.length?`<div class="result-section">JANUARY — DECEMBER</div><div class="timeline"><div class="timeline-grid">${entries.map(e=>`<div class="timeline-item"><div class="timeline-month">${String(e.month).padStart(2,'0')} / 2026</div><div class="timeline-text">${escapeHtml(e.text)}</div></div>`).join('')}</div></div>`:'';
+ const selected=topics.filter(t=>data.topics[t.id]?.on);
+ $('featureResult').innerHTML=selected.map((t,i)=>{const a=data.topics[t.id],photo=a.photo?`<div class="feature-photo"><img src="${a.photo}" alt="${escapeHtml(t.label)} 관련 사진"></div>`:'';
+ return `<article class="feature ${a.photo?'':'no-photo'}">${photo}<div class="feature-copy"><div class="feature-kicker">${String(i+1).padStart(2,'0')} / 2026 ANNUAL MEMORY · ${t.emoji} ${t.label}</div><div class="feature-title">${escapeHtml(a.title||t.label)}</div><div class="feature-q">${escapeHtml(t.q)}</div><div class="feature-description">${escapeHtml(a.desc||'')}</div></div></article>`}).join('')||'<div class="card" style="color:#637d92">선택 항목 없이도 나만의 연말 회고집을 만들 수 있어요.</div>';
+ $('reflectionResult').innerHTML=questions.map(q=>`<article class="reflect-card"><div class="reflect-num">REFLECTION ${q.num} / 2026</div><h3>${escapeHtml(q.head)}</h3><div class="question">${escapeHtml(q.prompt)}</div><div class="answer">${escapeHtml(data[q.key]||'')}</div></article>`).join('');
+ $('formView').style.display='none';$('resultView').style.display='block';window.scrollTo(0,0);return true;
+}
+function edit(){ $('resultView').style.display='none';$('formView').style.display='block';window.scrollTo(0,0)}
 
+// ---- Self-contained high-resolution PDF / image export ----
+const W=794,H=1123,SCALE=2;
+function canvasPage(){const c=document.createElement('canvas');c.width=W*SCALE;c.height=H*SCALE;const ctx=c.getContext('2d',{alpha:false});ctx.scale(SCALE,SCALE);return{c,ctx}}
+function gradient(ctx,y0,y1,colors){const g=ctx.createLinearGradient(0,y0,0,y1);for(const [p,color] of colors)g.addColorStop(p,color);return g}
+function rect(ctx,x,y,w,h,fill){ctx.fillStyle=fill;ctx.fillRect(x,y,w,h)}
+function line(ctx,x,y,xx,yy,color='#c5d3df',weight=1){ctx.strokeStyle=color;ctx.lineWidth=weight;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(xx,yy);ctx.stroke()}
+function text(ctx,str,x,y,font='18px sans-serif',color='#293c50',align='left'){
+ ctx.save();ctx.font=font;ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline='alphabetic';ctx.fillText(str,x,y);ctx.restore();
+}
+function linesFor(ctx,input,maxWidth,font){ctx.font=font;const text=String(input||'');const out=[];
+ for(const para of text.split('\n')){if(!para){out.push('');continue}let curr='';for(const ch of para){if(ctx.measureText(curr+ch).width>maxWidth&&curr){const br=curr.lastIndexOf(' ');if(br>1){out.push(curr.slice(0,br));curr=curr.slice(br+1)+ch}else{out.push(curr);curr=ch}}else curr+=ch}if(curr)out.push(curr)}return out;
+}
+function drawLines(ctx,arr,x,y,font,lineH,color,max=Infinity){ctx.font=font;ctx.fillStyle=color;ctx.textBaseline='alphabetic';for(let i=0;i<Math.min(arr.length,max);i++)ctx.fillText(arr[i],x,y+i*lineH)}
+function writeHeader(ctx,label,number){rect(ctx,0,0,W,H,'#f8f7f3');rect(ctx,0,0,27,H,'#e4e4d8');
+ text(ctx,'일.독.클   ·   YEAR ARCHIVE 2026',68,67,'bold 12px Arial','#58728f');
+ text(ctx,label.toUpperCase(),728,67,'bold 12px Arial','#58728f','right');
+ line(ctx,68,88,727,88,'#b9c7d4',1.2);
+ line(ctx,68,1060,727,1060,'#b9c7d4',1.1);
+ text(ctx,"what's in my book  /  2026 YEAR END",70,1083,'11px Arial','#7992a9');
+ text(ctx,String(number).padStart(2,'0'),720,1083,'12px Georgia','#6b859c','right');
+}
+function drawCover(data){const {c,ctx}=canvasPage();
+ rect(ctx,0,0,W,H,gradient(ctx,0,H,[[0,'#bdbdc9'],[.30,'#acaec1'],[.47,'#818fad'],[.53,'#5473a2'],[.7,'#527caa'],[1,'#73a8be']]));
+ rect(ctx,0,H*.52,W,H*.48,gradient(ctx,H*.52,H,[[0,'rgba(33,65,111,.26)'],[.4,'rgba(44,103,152,.12)'],[1,'rgba(127,201,206,.11)']]));
+ // Quiet horizontal ripples echo the cover's soft ocean without copying its artwork.
+ for(let y=590;y<H;y+=7){const a=.014+(y/H)*.02;line(ctx,44,y,792,y,`rgba(235,240,238,${a})`,(y%3)+.3)}
+ line(ctx,34,582,W,582,'rgba(249,246,226,.3)',1.2);
+ rect(ctx,0,0,46,H,'#f0eedb');rect(ctx,41,0,5,H,'rgba(135,150,152,.16)');
+ ctx.save();ctx.translate(25,1002);ctx.rotate(-Math.PI/2);text(ctx,'일.독.클   /   ANNUAL REFLECTION 2026',0,0,'bold 12px Arial','#56718d');ctx.restore();
+ text(ctx,"what's in my book   ·   YEAR END ARCHIVE",86,105,'bold 13px Arial','#f8f4dd');
+ ctx.save();ctx.translate(428,500);ctx.rotate(-.16);text(ctx,'2026',0,0,'italic 160px Georgia, serif','#fcf9e5','center');ctx.restore();
+ line(ctx,95,782,692,782,'rgba(247,244,225,.5)',1.3);
+ text(ctx,'한 해를 담다',97,864,'500 39px "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif','#fbf8e7');
+ text(ctx,String(data.nickname||'나')+'의 연말 회고',97,913,'18px "Apple SD Gothic Neo", sans-serif','#f3f0dd');
+ text(ctx,'2026  ·  01—12',100,1030,'bold 13px Georgia','#f7f4dc');return c;
+}
+function drawIntro(data,num){const {c,ctx}=canvasPage();writeHeader(ctx,'one year in one sentence',num);
+ text(ctx,'01',74,187,'italic 64px Georgia','#b5c3ce');
+ text(ctx,'올해의 한 문장',78,268,'bold 36px sans-serif','#2d557b');
+ text(ctx,'2026년을 한 문장으로 표현한다면?',80,330,'17px sans-serif','#72869a');
+ line(ctx,79,358,711,358,'#b8c8d5',2);
+ const words=linesFor(ctx,data.oneLine,608,'bold 30px sans-serif');drawLines(ctx,words,82,465,'bold 30px sans-serif',54,'#385a7d',9);
+ text(ctx,'기억하고 싶은 2026년의 마음을 이곳에 담았습니다.',82,946,'15px sans-serif','#8395a7');
+ return c;
+}
+function drawTimeline(data,num){const {c,ctx}=canvasPage();writeHeader(ctx,'twelve months',num);
+ text(ctx,'열두 달의 기록',80,180,'bold 35px sans-serif','#315a7e');
+ text(ctx,'매달 기억하고 싶은 한 장면',81,216,'16px sans-serif','#8195a6');
+ for(let i=0;i<12;i++){
+  const m=i+1,x=i%2?414:80,y=270+Math.floor(i/2)*128;
+  const val=(data.months||{})[m]||'';
+  line(ctx,x,y,x+290,y,'#b8cbd9',1);
+  text(ctx,String(m).padStart(2,'0'),x,y+28,'bold 21px Georgia','#5e81a2');
+  text(ctx,'/ 2026',x+31,y+27,'12px Georgia','#879cb1');
+  const arr=linesFor(ctx,val,274,'15px sans-serif');drawLines(ctx,arr.slice(0,3),x,y+56,'15px sans-serif',22,'#374d64');
+ }
+ return c;
+}
+function loadedPhoto(src){return new Promise(resolve=>{if(!src)return resolve(null);const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>resolve(null);im.src=src})}
+function drawPhoto(ctx,image,x,y,w,h){
+ rect(ctx,x+11,y+11,w,h,'#e1e8ee');rect(ctx,x,y,w,h,'#fff');
+ ctx.strokeStyle='#c5d2de';ctx.lineWidth=1;ctx.strokeRect(x,y,w,h);
+ if(!image)return;
+ const iw=image.naturalWidth||image.width||1,ih=image.naturalHeight||image.height||1;
+ const scale=Math.min((w-16)/iw,(h-16)/ih);const dw=iw*scale,dh=ih*scale;
+ ctx.drawImage(image,x+(w-dw)/2,y+(h-dh)/2,dw,dh);
+}
+function drawMemory(spec,num){const {c,ctx}=canvasPage();writeHeader(ctx,'memory / '+spec.topic.label,num);
+ text(ctx,'2026  ·  '+spec.topic.label,80,155,'bold 16px sans-serif','#577b9b');
+ const hasPhoto=!!spec.image;let textX=80,textW=628,txtY=306;
+ if(hasPhoto){drawPhoto(ctx,spec.image,75,224,280,525);textX=397;textW=310;txtY=318}
+ else{text(ctx,'MEMORY NOTE',80,260,'italic 46px Georgia','#c4d2df');txtY=342}
+ const titleLines=linesFor(ctx,spec.title||spec.topic.label,textW,'bold 27px sans-serif').slice(0,3);
+ drawLines(ctx,titleLines,textX,txtY,'bold 27px sans-serif',37,'#2a4e73');
+ const questionLines=linesFor(ctx,spec.topic.q,textW,'15px sans-serif');
+ let yy=txtY+45+(titleLines.length-1)*37;line(ctx,textX,yy-24,textX+textW,yy-24,'#aebfcf');
+ drawLines(ctx,questionLines,textX,yy,'15px sans-serif',25,'#71889d');yy+=questionLines.length*25+37;
+ const content=spec.chunk;
+ drawLines(ctx,content,textX,yy,'17px sans-serif',30,'#354e66');
+ if(hasPhoto){text(ctx,'A MOMENT TO KEEP',76,802,'italic 17px Georgia','#839bb0');line(ctx,76,826,357,826,'#bccbd7');}
+ return c;
+}
+function drawReflection(spec,num){const {c,ctx}=canvasPage();writeHeader(ctx,'reflection',num);
+ text(ctx,'REFLECTION  '+spec.q.num,79,161,'bold 14px Georgia','#7992a8');
+ text(ctx,spec.q.head,78,246,'bold 37px sans-serif','#2b5479');
+ line(ctx,78,285,712,285,'#b6c8d6',1.5);
+ const questionLines=linesFor(ctx,spec.q.prompt,621,'17px sans-serif');drawLines(ctx,questionLines,80,340,'17px sans-serif',28,'#6c8196');
+ const top=365+questionLines.length*28;
+ for(let y=top+20;y<1010;y+=37)line(ctx,81,y,710,y,'rgba(126,159,186,.22)');
+ drawLines(ctx,spec.chunk,81,top+11,'20px sans-serif',37,'#344e67');return c;
+}
+async function makeSpecs(data){
+ const specs=[{kind:'cover',data},{kind:'intro',data}];
+ const months=Object.values(data.months||{}).filter(x=>String(x).trim());
+ if(data.timelineOn&&months.length)specs.push({kind:'timeline',data});
+ const ctx=document.createElement('canvas').getContext('2d');
+ for(const topic of topics){const item=(data.topics||{})[topic.id];if(!item?.on)continue;
+  const image=await loadedPhoto(item.photo);const title=item.title||topic.label;
+  // Preserve all text: split long notes into continuation pages instead of clipping.
+  const maxWidth=image?310:628,first=linesFor(ctx,item.desc||'',maxWidth,'17px sans-serif');
+  const titleRows=Math.min(3,linesFor(ctx,title,image?310:628,'bold 27px sans-serif').length);
+  const questionRows=linesFor(ctx,topic.q,image?310:628,'15px sans-serif').length;
+  const firstCount=image?Math.max(8,16-questionRows-(titleRows-1)):Math.max(12,19-questionRows-(titleRows-1));
+  specs.push({kind:'memory',topic,title,image,chunk:first.slice(0,firstCount)});
+  let remaining=first.slice(firstCount).join(' ');
+  while(remaining){const more=linesFor(ctx,remaining,628,'17px sans-serif');specs.push({kind:'memory',topic:{...topic,label:topic.label+' · 이어서'},title:title+' (계속)',image:null,chunk:more.slice(0,18)});remaining=more.slice(18).join(' ')}
+ }
+ for(const q of questions){const lines=linesFor(ctx,data[q.key]||'',625,'20px sans-serif');
+  const n=16;for(let i=0;i<Math.max(1,Math.ceil(lines.length/n));i++)specs.push({kind:'reflection',q:i?{...q,head:q.head+' · 이어서'}:q,chunk:lines.slice(i*n,(i+1)*n)});
+ }
+ return specs;
+}
+function renderSpec(spec,i){switch(spec.kind){case'cover':return drawCover(spec.data);case'intro':return drawIntro(spec.data,i+1);case'timeline':return drawTimeline(spec.data,i+1);case'memory':return drawMemory(spec,i+1);case'reflection':return drawReflection(spec,i+1)}}
+function canvasBlob(canvas,type='image/jpeg',quality=.86){return new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('이미지 생성 실패')),type,quality))}
+function makePdfFromJpegs(jpgs){
+ const encoder=new TextEncoder(),chunks=[];let length=0;const offsets=[0];
+ function put(part){const raw=typeof part==='string'?encoder.encode(part):part;chunks.push(raw);length+=raw.byteLength}
+ function obj(id,parts){offsets[id]=length;put(id+' 0 obj\n');for(const p of parts)put(p);put('\nendobj\n')}
+ const count=jpgs.length;
+ put('%PDF-1.4\n%\xC2\xB5\xC2\xB6\n');
+ obj(1,['<< /Type /Catalog /Pages 2 0 R >>']);
+ const kids=jpgs.map((_,i)=>3+i*3+' 0 R').join(' ');
+ obj(2,[`<< /Type /Pages /Count ${count} /Kids [${kids}] >>`]);
+ for(let i=0;i<count;i++){
+  const pid=3+i*3,cid=4+i*3,iid=5+i*3,jpg=jpgs[i];
+  obj(pid,[`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /Im0 ${iid} 0 R >> >> /Contents ${cid} 0 R >>`]);
+  const content=encoder.encode('q\n595.28 0 0 841.89 0 0 cm\n/Im0 Do\nQ\n');
+  obj(cid,[`<< /Length ${content.length} >>\nstream\n`,content,'endstream']);
+  obj(iid,[`<< /Type /XObject /Subtype /Image /Width ${W*SCALE} /Height ${H*SCALE} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpg.byteLength} >>\nstream\n`,jpg,'\nendstream']);
+ }
+ const xref=length;const total=2+count*3;
+ put('xref\n0 '+(total+1)+'\n0000000000 65535 f \n');
+ for(let i=1;i<=total;i++)put(String(offsets[i]).padStart(10,'0')+' 00000 n \n');
+ put('trailer\n<< /Size '+(total+1)+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF');
+ return new Blob(chunks,{type:'application/pdf'});
+}
+let exporting=false;
+async function exportPDF(){if(exporting)return;exporting=true;const b=$('pdfBtn');const previous=b.textContent;b.disabled=true;b.textContent='PDF 만드는 중…';
+ try{
+  const data=getData();if(document.fonts?.ready)await document.fonts.ready;
+  const specs=await makeSpecs(data),jpegs=[];
+  for(let i=0;i<specs.length;i++){const canvas=renderSpec(specs[i],i);const blob=await canvasBlob(canvas);jpegs.push(new Uint8Array(await blob.arrayBuffer()));$('exportStatus').textContent=`PDF 만드는 중 · ${i+1}/${specs.length}페이지`}
+  const pdf=makePdfFromJpegs(jpegs),filename=cleanName(data.nickname)+'_2026_연말회고.pdf';
+  const file=new File([pdf],filename,{type:'application/pdf'});
+  if(navigator.share&&navigator.canShare){try{if(navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'2026년 일독클 연말 회고'});$('exportStatus').textContent='공유 작업이 종료되었습니다.';return}}catch(err){if(err.name==='AbortError'){$('exportStatus').textContent='공유를 취소했어요.';return}}}
+  const url=URL.createObjectURL(pdf);const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),120000);
+  $('exportStatus').textContent='PDF 다운로드를 요청했어요. 저장되지 않으면 Chrome/Safari에서 다시 시도해 주세요.';
+ }catch(err){console.error(err);$('exportStatus').textContent='PDF 생성 실패: '+err.message;alert('PDF를 생성하지 못했어요. Chrome 또는 Safari에서 다시 시도해주세요.')}
+ finally{exporting=false;b.disabled=false;b.textContent=previous}
+}
+async function showImages(){const b=$('imageBtn');b.disabled=true;const before=b.textContent;b.textContent='이미지 준비 중…';
+ try{if(document.fonts?.ready)await document.fonts.ready;currentImagePages=await makeSpecs(getData());currentPage=0;$('imageOverlay').style.display='block';document.body.style.overflow='hidden';paintImagePage()}
+ catch(e){alert('이미지를 표시하지 못했습니다: '+e.message)}finally{b.textContent=before;b.disabled=false}}
+function paintImagePage(){if(!currentImagePages.length)return;const c=renderSpec(currentImagePages[currentPage],currentPage);$('pageImage').src=c.toDataURL('image/jpeg',.9);$('overlayCounter').textContent=(currentPage+1)+' / '+currentImagePages.length;$('prevPage').disabled=currentPage===0;$('nextPage').disabled=currentPage===currentImagePages.length-1;}
+function closeImages(){$('imageOverlay').style.display='none';document.body.style.overflow='';currentImagePages=[];$('pageImage').removeAttribute('src')}
+
+for(const t of topics){$('on_'+t.id).addEventListener('change',()=>{toggle(t.id);save()});$('pic_'+t.id).addEventListener('change',()=>onPhoto(t.id));$('title_'+t.id).addEventListener('input',queueSave);$('desc_'+t.id).addEventListener('input',queueSave)}
+$('timelineOn').addEventListener('change',()=>{toggleTimeline();save()});
+for(let m=1;m<=12;m++)$('month_'+m).addEventListener('input',queueSave);
+for(const id of ['nickname','oneLine','best','learned','future'])$(id).addEventListener('input',queueSave);
+$('finishBtn').addEventListener('click',showResult);$('editBtn').addEventListener('click',edit);
+$('clearBtn').addEventListener('click',()=>{if(confirm('이 브라우저에 저장된 2026년 회고 기록을 모두 지울까요?')){localStorage.removeItem(STORAGE_KEY);location.reload()}});
+$('pdfBtn').addEventListener('click',exportPDF);$('imageBtn').addEventListener('click',showImages);$('closeOverlay').addEventListener('click',closeImages);
+$('prevPage').addEventListener('click',()=>{if(currentPage>0){currentPage--;paintImagePage()}});$('nextPage').addEventListener('click',()=>{if(currentPage+1<currentImagePages.length){currentPage++;paintImagePage()}});
+restore();
 </script>
-</body></html>
+</body>
+</html>
